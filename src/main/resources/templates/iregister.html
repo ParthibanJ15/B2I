@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2I - Investor Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-[#0A192F] px-6 py-3 shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#">
+            <img src="/images/b2i 3.png" alt="B2I Logo" class="h-16">
+        </a>
+
+        <!-- Nav Links -->
+        <ul class="hidden md:flex space-x-6 text-white font-semibold">
+            <li><a href="#" class="hover:text-[#F1C40F]">Home</a></li>
+            <li><a href="#volunteer" class="hover:text-[#F1C40F]">Volunteer</a></li>
+            <li><a href="#investor" class="hover:text-[#F1C40F]">Investor</a></li>
+            <li><a href="#about" class="hover:text-[#F1C40F]">About</a></li>
+            <li><a href="#contact" class="hover:text-[#F1C40F]">Contact</a></li>
+        </ul>
+
+        <!-- Auth Buttons -->
+        <div class="space-x-3">
+            <a href="login.html" class="border border-[#F1C40F] text-[#F1C40F] px-4 py-1 rounded hover:bg-[#F1C40F] hover:text-[#0A192F] transition">Login</a>
+            <a href="register.html" class="border border-[#F1C40F] bg-[#F1C40F] text-[#0A192F] font-bold px-4 py-1 rounded hover:opacity-90 transition">Register</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Register Form -->
+<div class="flex justify-center items-center min-h-[85vh]">
+    <div class="bg-white rounded-lg shadow-lg p-10 w-full max-w-lg">
+        <h2 class="text-2xl font-bold text-center text-[#0A192F] mb-6">Create Your B2I Account</h2>
+
+        <form action="/iregisterf" method="post" class="space-y-4">
+            <!-- Name -->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">Full Name</label>
+                <input type="text" name="iname" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!--UName-->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">User Name</label>
+                <input type="text" name="iuname" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">Email Address</label>
+                <input type="email" name="iemail" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!-- Number -->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">Phone Number</label>
+                <input type="tel" name="iphoneno" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!--State-->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">State</label>
+                <input type="text" name="istate" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!--District-->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">District</label>
+                <input type="text" name="idistrict" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">Password</label>
+                <input type="password" name="ipassword1" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!-- Confirm Password -->
+            <div>
+                <label class="block text-sm font-medium text-[#0A192F]">Confirm Password</label>
+                <input type="password" name="ipassword2" required class="mt-1 block w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-[#F1C40F] focus:border-[#F1C40F]">
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="w-full bg-[#F1C40F] hover:bg-yellow-500 text-[#0A192F] font-bold py-3 rounded-lg transition">
+                Register
+            </button>
+        </form>
+
+        <!-- Already have an account -->
+        <p class="mt-6 text-center text-sm text-gray-600">
+            Already have an account?
+            <a href="/ilogin" class="text-[#F1C40F] font-semibold hover:underline">Login</a>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

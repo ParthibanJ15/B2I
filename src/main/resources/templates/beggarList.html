@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2I - Registered Beggars</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-[#0A192F] px-6 py-3 shadow-md fixed w-full z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#">
+            <img src="/images/b2i 3.png" alt="B2I Logo" class="h-16">
+        </a>
+
+        <!-- Nav Links -->
+        <ul class="hidden md:flex space-x-6 text-white font-semibold">
+            <li><a href="/" class="hover:text-[#F1C40F]">Home</a></li>
+            <li><a href="#volunteer" class="hover:text-[#F1C40F]">Volunteer</a></li>
+            <li><a href="#investor" class="hover:text-[#F1C40F]">Investor</a></li>
+            <li><a href="#about" class="hover:text-[#F1C40F]">About</a></li>
+            <li><a href="#contact" class="hover:text-[#F1C40F]">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<div class="pt-32 px-4">
+    <h2 class="text-3xl font-bold text-center text-[#0A192F] mb-10">Registered Beggars</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div th:each="beggar : ${beggars}" class="bg-white rounded-lg shadow-lg p-6">
+            <h3 class="text-xl font-semibold text-[#0A192F] mb-3" th:text="${beggar.begname}">Beggar Name</h3>
+            <p class="text-gray-700 mb-1"><strong>Business Idea:</strong> <span th:text="${beggar.bidea}">Idea</span></p>
+            <p class="text-gray-700 mb-1"><strong>District:</strong> <span th:text="${beggar.begdistrict}">District</span></p>
+            <p class="text-gray-700 mb-1"><strong>State:</strong> <span th:text="${beggar.begstate}">State</span></p>
+            <p class="text-gray-700 mb-1"><strong>Amount Required:</strong> ₹<span th:text="${beggar.amountreq}">0</span></p>
+            <p class="text-gray-700 mb-3"><strong>Amount Received:</strong> ₹<span th:text="${beggar.amountrec}">0</span></p>
+            <p class="text-gray-700 mb-3"><strong>Volunteer ID:</strong> <span th:text="${beggar.volid}">VolID</span></p>
+            <a th:href="@{/beggars/{id}(id=${beggar.id})}" class="block w-full text-center bg-[#F1C40F] hover:bg-yellow-500 text-[#0A192F] font-semibold py-2 rounded transition">
+                View Details
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

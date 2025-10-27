@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B2I - Login Choice</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-[#0A192F] px-6 py-3 shadow-md">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#">
+      <img src="/images/b2i 3.png" alt="B2I Logo" class="h-14">
+    </a>
+
+    <!-- Nav Links -->
+    <ul class="hidden md:flex space-x-6 text-white font-semibold">
+      <li><a href="#" class="hover:text-[#F1C40F]">Home</a></li>
+      <li><a href="#volunteer" class="hover:text-[#F1C40F]">Volunteer</a></li>
+      <li><a href="#investor" class="hover:text-[#F1C40F]">Investor</a></li>
+      <li><a href="#about" class="hover:text-[#F1C40F]">About</a></li>
+      <li><a href="#contact" class="hover:text-[#F1C40F]">Contact</a></li>
+    </ul>
+
+    <!-- Auth Buttons -->
+    <div class="space-x-3">
+      <a href="login.html" class="border border-[#F1C40F] text-[#F1C40F] px-4 py-1 rounded hover:bg-[#F1C40F] hover:text-[#0A192F] transition">Login</a>
+      <a href="register.html" class="border border-[#F1C40F] bg-[#F1C40F] text-[#0A192F] font-bold px-4 py-1 rounded hover:opacity-90 transition">Register</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Card -->
+<div class="flex justify-center items-center min-h-[80vh]">
+  <div class="bg-white rounded-lg shadow-lg p-10 text-center w-full max-w-md">
+    <h2 class="text-2xl font-bold text-[#0A192F] mb-6">Welcome to B2I</h2>
+
+    <div class="space-y-4">
+      <a href="/ilogin"
+         class="block w-full bg-[#F1C40F] hover:bg-yellow-500 text-[#0A192F] font-semibold py-3 rounded transition">
+        Investor Login
+      </a>
+
+      <a href="/vlogin"
+         class="block w-full bg-[#F1C40F] hover:bg-yellow-500 text-[#0A192F] font-semibold py-3 rounded transition">
+        Volunteer Login
+      </a>
+      <a href="/registerpgs"><h2 class="text-1xl text-[#F1C40F] mb-6">Need to Register?</h2></a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

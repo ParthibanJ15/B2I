@@ -1,0 +1,101 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #f6410f;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.auth-buttons .btn {
+  padding: 6px 16px;
+  border: 2px solid #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.auth-buttons .login:hover {
+  background-color: white;
+  color: #f6410f;
+}
+
+.auth-buttons .register {
+  font-weight: bold;
+}
+
+.auth-buttons .register:hover {
+  background-color: white;
+  color: #f6410f;
+}
+
+/* Welcome Section */
+.welcome-box {
+  margin: 80px auto;
+  max-width: 400px;
+  background: #ddd;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.welcome-box h1 {
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.big-btn {
+  display: block;
+  padding: 18px;
+  background-color: #f6410f;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.big-btn:hover {
+  background-color: #c23209;
+}

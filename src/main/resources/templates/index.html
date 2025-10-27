@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B2I - Beg2Invest</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-[#0A192F] shadow z-50">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+
+        <!-- Logo -->
+        <a href="#">
+            <img src="/images/b2i 3.png" alt="B2I Logo" class="h-14 md:h-16 object-contain">
+        </a>
+
+        <!-- Links -->
+        <ul class="hidden md:flex space-x-8 text-lg font-medium">
+            <li><a href="#" class="text-white hover:text-[#F1C40F] transition">Home</a></li>
+            <li><a href="#about" class="text-white hover:text-[#F1C40F] transition">About</a></li>
+            <li><a href="#how" class="text-white hover:text-[#F1C40F] transition">How It Works</a></li>
+            <li><a href="#join" class="text-white hover:text-[#F1C40F] transition">Join</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Slideshow -->
+<div class="relative h-screen overflow-hidden mt-16">
+    <div class="absolute inset-0 animate-slideShow">
+        <img src="/images/Index1.jpg"
+             class="w-full h-full object-cover" alt="Slide 1">
+    </div>
+    <div class="absolute inset-0 animate-slideShow animation-delay-5s">
+        <img src="/images/Index2.jpg"
+             class="w-full h-full object-cover" alt="Slide 2">
+    </div>
+    <div class="absolute inset-0 animate-slideShow animation-delay-10s">
+        <img src="/images/Index3.jpg"
+             class="w-full h-full object-cover" alt="Slide 3">
+    </div>
+
+    <!-- Overlay Text -->
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center text-white px-6">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">From Streets to Startups</h1>
+        <p class="text-lg md:text-xl mb-6 max-w-2xl">
+            B2I empowers beggars to become entrepreneurs by connecting them with volunteers, mentors, and investors.
+        </p>
+        <a href="#join" class="bg-[#F1C40F] hover:bg-yellow-600 text-white px-6 py-3 rounded-lg font-semibold transition">
+            Get Started
+        </a>
+    </div>
+</div>
+
+<!-- About Section -->
+<section id="about" class="py-20 bg-white text-center">
+    <h2 class="text-3xl font-bold mb-6">About B2I</h2>
+    <p class="max-w-3xl mx-auto text-lg text-gray-700">
+        Beg2Invest (B2I) is a platform designed to transform lives by turning beggars into entrepreneurs.
+        Through innovative funding models and mentorship, we help individuals start small businesses,
+        achieve financial independence, and contribute to society with pride.
+    </p>
+</section>
+
+<!-- How It Works -->
+<section id="how" class="py-16 bg-gray-100 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-10 text-[#0A192F]">How It Works</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-6 bg-white rounded-2xl shadow">
+                <h3 class="text-xl font-semibold mb-3 text-[#F1C40F]">1. Register</h3>
+                <p>Beggars are registered with their identity and business ideas.</p>
+            </div>
+            <div class="p-6 bg-white rounded-2xl shadow">
+                <h3 class="text-xl font-semibold mb-3 text-[#F1C40F]">2. Connect</h3>
+                <p>Volunteers and investors connect to fund and mentor the ideas.</p>
+            </div>
+            <div class="p-6 bg-white rounded-2xl shadow">
+                <h3 class="text-xl font-semibold mb-3 text-[#F1C40F]">3. Transform</h3>
+                <p>Ideas are implemented into real businesses, creating entrepreneurs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Join Section -->
+<section id="join" class="py-16 px-6 max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-6 text-[#0A192F]">Join the Movement</h2>
+    <p class="text-lg max-w-2xl mx-auto mb-8">
+        Be part of this revolutionary change. Mentor, invest, or volunteer to help transform lives today.
+    </p>
+    <a href="/loginpgs" class="bg-[#F1C40F] hover:bg-yellow-600 text-white px-8 py-3 rounded-lg text-lg font-semibold transition">
+        Join Now
+    </a>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#0A192F] text-white py-6 text-center">
+    <p>&copy; 2025 Beg2Invest. All Rights Reserved.</p>
+</footer>
+
+<!-- Custom Slideshow Animation -->
+<style>
+    .animate-slideShow {
+      animation: slideShow 15s infinite;
+    }
+    .animation-delay-5s {
+      animation-delay: 5s;
+    }
+    .animation-delay-10s {
+      animation-delay: 10s;
+    }
+    @keyframes slideShow {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      30% { opacity: 1; }
+      35% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+</style>
+</body>
+</html>

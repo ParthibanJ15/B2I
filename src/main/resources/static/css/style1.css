@@ -1,0 +1,91 @@
+/* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+          font-family: Arial, sans-serif;
+          background: #f9f9f9;
+          color: #333;
+        }
+
+        /* Navbar */
+        nav {
+          position: fixed;
+          top: 0;
+          width: 100%;
+          background: #111;
+          color: #fff;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 12px 50px;
+          z-index: 1000;
+        }
+
+        nav .logo {
+          font-size: 22px;
+          font-weight: bold;
+          color: #f1c40f; /* placeholder logo color */
+        }
+
+        nav ul {
+          list-style: none;
+          display: flex;
+        }
+
+        nav ul li {
+          margin-left: 25px;
+        }
+
+        nav ul li a {
+          text-decoration: none;
+          color: #fff;
+          font-size: 16px;
+          transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+          color: #f1c40f;
+        }
+
+        /* Slideshow */
+        .slideshow-container {
+          margin-top: 60px; /* below navbar */
+          position: relative;
+          max-width: 100%;
+          height: 500px;
+          overflow: hidden;
+        }
+
+        .slide {
+          display: none;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        .fade {
+          animation: fade 1.5s ease-in-out;
+        }
+
+        @keyframes fade {
+          from {opacity: .4;}
+          to {opacity: 1;}
+        }
+
+        /* Content */
+        .content {
+          padding: 60px 20px;
+          text-align: center;
+        }
+
+        .content h1 {
+          font-size: 2.5rem;
+          margin-bottom: 20px;
+          color: #111;
+        }
+
+        .content p {
+          font-size: 18px;
+          max-width: 700px;
+          margin: 0 auto;
+          line-height: 1.6;
